@@ -1,0 +1,4 @@
+Har gjort:
+Under denna lektion så gjorde jag flera logotyper för olika av mina funktioner samt att jag lade till allt som jag hade tänkt ha i min main_page. Jag kom dock senare på att en webshop kommer att vara för svår att göra då jag behöver göra både en admin sida samt en användar sida då adminen till exempel ska kunna lägga till och ta bort bland annat produkter och kategorier. Jag har därför bestämt mig för att göra en resedagbokssida som kommer använda sig av ungefär samma design samt ha ett crud interface då man teill exempel kommer att kunna lägga till resor samt, redigera de och ta bort.
+
+Nästa lektion: Göra klart min main_page det vill säga tänka om designen lite och vilka funktioner jag ska ha och sedan lägga in de i min kod.
